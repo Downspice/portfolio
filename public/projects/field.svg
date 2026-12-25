@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="base" x2=".8" y2="1">
+      <stop stop-color="#291b4c"/><stop offset="1" stop-color="#8455e9"/>
+    </linearGradient>
+    <linearGradient id="plate" x2=".9" y2=".5">
+      <stop stop-color="#f4eaff"/><stop offset="1" stop-color="#b091ff"/>
+    </linearGradient>
+    <pattern id="grid" width="100" height="50" patternUnits="userSpaceOnUse">
+      <path d="m0 0 100 50M0 50 100 0" fill="none" stroke="#d8c4ff" opacity=".24"/>
+    </pattern>
+    <g id="layer" stroke="#d5c2ff" stroke-width="2" stroke-linejoin="round">
+      <path fill="#4f30b9" d="m-200 0 200 100 200-100v23L0 123l-200-100Z"/>
+      <path fill="#8b66e7" d="m-200 0 200 100v23l-200-100Z"/>
+      <path fill="url(#plate)" d="M0-100 200 0 0 100-200 0Z"/>
+    </g>
+  </defs>
+  <path fill="url(#base)" d="M0 0h800v450H0z"/>
+  <path fill="url(#grid)" d="M0 0h800v450H0z"/>
+  <g fill="none" stroke="#eae3ff" stroke-width="3">
+    <path d="M0 200l100-50 200 100m500-50-100-50-200 100M0 300l100 50 200-100m500 50-100 50-200-100"/>
+    <circle cx="100" cy="150" r="9"/><circle cx="700" cy="150" r="9"/>
+    <circle cx="100" cy="350" r="9"/><circle cx="700" cy="350" r="9"/>
+  </g>
+  <use xlink:href="#layer" x="400" y="295"/>
+  <use xlink:href="#layer" x="400" y="216"/>
+  <use xlink:href="#layer" x="400" y="137"/>
+  <g transform="translate(400 137) scale(1 .55) rotate(-45)" fill="none" stroke="#4e2eaa" stroke-width="18">
+    <circle r="69" stroke-dasharray="36.13 18.06" stroke-width="34"/>
+    <circle r="49"/><circle r="15"/>
+  </g>
+</svg>
