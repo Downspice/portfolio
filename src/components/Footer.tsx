@@ -38,7 +38,7 @@ export function Footer() {
             </div>
             <p className="font-mono-label text-xs text-muted-foreground/60 leading-relaxed">
               &copy; {currentYear} Joseph Awer. All rights reserved.<br />
-              Built with Next.js · Designed with culture.
+              Designed with culture.
             </p>
           </div>
 
