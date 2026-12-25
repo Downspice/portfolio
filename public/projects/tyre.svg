@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="gold" x2="1" y2="1">
+      <stop stop-color="#ffe77b"/><stop offset=".55" stop-color="#ffbe18"/><stop offset="1" stop-color="#ee8902"/>
+    </linearGradient>
+    <linearGradient id="rubber" x2="0" y2="1">
+      <stop stop-color="#777570"/><stop offset=".12" stop-color="#40403d"/><stop offset=".44" stop-color="#212120"/><stop offset="1" stop-color="#080806"/>
+    </linearGradient>
+    <linearGradient id="steel" x2=".3" y2="1">
+      <stop stop-color="#fff7d8"/><stop offset=".24" stop-color="#8c8b85"/><stop offset=".55" stop-color="#403f3d"/><stop offset=".82" stop-color="#dddcd5"/><stop offset="1" stop-color="#64615a"/>
+    </linearGradient>
+    <radialGradient id="face" cx=".34" cy=".26" r=".73">
+      <stop stop-color="#53524e"/><stop offset=".72" stop-color="#242424"/><stop offset="1" stop-color="#0c0c0c"/>
+    </radialGradient>
+    <filter id="shadow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="13"/></filter>
+    <path id="block" d="M0 0h25l9 6h21l-4-6h24l11 7h22l-5-7h25" stroke="#0a0a09" stroke-width="8" fill="none"/>
+    <path id="lettering" d="M-145 0a145 145 0 1 1 290 0"/>
+    <g id="lug">
+      <rect x="-12" y="-86" width="24" height="30" rx="10" fill="#090909" stroke="#96948e" stroke-width="2"/>
+      <circle cy="-36" r="7" fill="url(#steel)" stroke="#181815" stroke-width="3"/>
+    </g>
+    <g id="pair"><use xlink:href="#lug"/><use xlink:href="#lug" transform="rotate(180)"/></g>
+  </defs>
+  <path fill="url(#gold)" d="M0 0h800v450H0z"/>
+  <g fill="none" stroke="#8c5405" opacity=".42">
+    <circle cx="400" cy="225" r="255"/><circle cx="400" cy="225" r="320" stroke-dasharray="2 8" stroke-width="3"/>
+    <path d="M0 225h800M400 0v450M0 423 800 27" stroke-dasharray="6 8"/>
+    <path d="M65 225h30m-15-15v30m625-15h30m-15-15v30" stroke-width="3"/>
+  </g>
+  <ellipse cx="393" cy="397" rx="150" ry="12" opacity=".46" filter="url(#shadow)" fill="#673000"/>
+  <g transform="translate(400 222) rotate(24) scale(.92)">
+    <path d="M-62-187h124v374H-62a140 187 0 0 1 0-374Z" fill="url(#rubber)"/>
+    <g>
+      <use xlink:href="#block" x="-109" y="-176"/><use xlink:href="#block" x="-140" y="-154"/>
+      <use xlink:href="#block" x="-166" y="-125"/><use xlink:href="#block" x="-184" y="-91"/>
+      <use xlink:href="#block" x="-196" y="-51"/><use xlink:href="#block" x="-202" y="-8"/>
+      <use xlink:href="#block" x="-200" y="35"/><use xlink:href="#block" x="-191" y="76"/>
+      <use xlink:href="#block" x="-175" y="112"/><use xlink:href="#block" x="-153" y="142"/>
+      <use xlink:href="#block" x="-125" y="166"/><use xlink:href="#block" x="-90" y="181"/>
+      <path d="M-20-187a140 187 0 0 0 0 374M21-187a140 187 0 0 0 0 374" fill="none" stroke="#080808" stroke-width="6"/>
+    </g>
+    <g transform="translate(62) scale(.75 1)">
+      <circle r="187" fill="url(#face)" stroke="#151512" stroke-width="3"/>
+      <g fill="none" stroke="#111">
+        <circle r="179" stroke-dasharray="3 5" stroke-width="9"/><circle r="169" stroke="#62615b" stroke-width="2"/>
+        <circle r="131" stroke-width="6"/><circle r="122" stroke="#575753" stroke-width="2"/>
+      </g>
+      <g font-family="Arial,sans-serif" font-weight="900" text-anchor="middle" fill="#ccc9bd">
+        <text font-size="30" letter-spacing="6"><textPath xlink:href="#lettering" startOffset="50%">TBMS</textPath></text>
+        <text transform="rotate(180)" font-size="17" letter-spacing="5"><textPath xlink:href="#lettering" startOffset="50%">HEAVY DUTY</textPath></text>
+      </g>
+      <circle r="112" fill="#0a0a0a" stroke="url(#steel)" stroke-width="9"/>
+      <circle r="96" fill="url(#steel)" stroke="#55544e" stroke-width="4"/>
+      <circle r="48" fill="#363632" stroke="#161611" stroke-width="4"/>
+      <use xlink:href="#pair"/><use xlink:href="#pair" transform="rotate(36)"/><use xlink:href="#pair" transform="rotate(72)"/>
+      <use xlink:href="#pair" transform="rotate(108)"/><use xlink:href="#pair" transform="rotate(144)"/>
+      <circle r="23" fill="url(#rubber)" stroke="url(#steel)" stroke-width="5"/>
+      <circle r="12" fill="#ffbf1f"/>
+    </g>
+  </g>
+</svg>
